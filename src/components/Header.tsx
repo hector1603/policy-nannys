@@ -10,9 +10,9 @@ export default function Header() {
 
   return (
     <header className="bg-white sticky top-0 z-50 shadow-sm">
-      <div className="max-w-5xl w-full px-6 py-0 flex items-center gap-6 justify-start">
+      <div className="max-w-5xl w-full px-6 py-0 flex items-center gap-6 justify-center sm:justify-start">
         {/* Logo */}
-        <div className="flex items-center gap-3 ml-2">
+        <div className="flex items-center gap-3 sm:ml-2">
           <div className="w-24 h-24 rounded-full flex items-center justify-center bg-white overflow-hidden">
             <Image src={Logo} alt="Nannys Home logo" className="object-cover" width={96} height={96} />
           </div>

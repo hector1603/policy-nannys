@@ -16,18 +16,18 @@ export default function PolicyLayout({ children, role }: PolicyLayoutProps) {
     <div className="min-h-screen bg-[#F7F4FB]">
       <Header />
 
-      <main className="max-w-4xl mx-auto px-4 py-10">
+      <main className="w-full mx-auto px-0 sm:px-4 md:px-6 md:max-w-4xl py-2 sm:py-4 md:py-6">
         <div className="bg-white shadow-md overflow-hidden">
 
           {/* Hero section */}
-          <div className="px-8 pt-10 pb-6 border-b border-[#E5D9F5]">
-            <h1 className="text-3xl md:text-4xl font-bold text-[#1a1a2e] mb-1">
+          <div className="px-4 sm:px-6 md:px-8 pt-8 sm:pt-10 pb-4 sm:pb-6 border-b border-[#E5D9F5]">
+            <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold text-[#1a1a2e] mb-1">
               Política de Seguridad y Privacidad
             </h1>
             <p className="text-[#6B4FA0] font-medium mb-6">Nannys Home</p>
 
             {/* Tab switcher */}
-            <div className="flex gap-6">
+            {/* <div className="flex gap-6">
               <Link
                 href="/clientes"
                 className={`text-sm font-semibold transition-all duration-200 pb-2 ${
@@ -48,18 +48,18 @@ export default function PolicyLayout({ children, role }: PolicyLayoutProps) {
               >
                 Para Niñeras
               </Link>
-            </div>
+            </div> */}
           </div>
 
           {/* Policy content */}
-          <div className="px-8 py-8">
+          <div className="px-4 sm:px-6 md:px-8 py-6 sm:py-8">
             {children}
           </div>
 
           {/* Footer / Contact */}
-          <div className="border-t border-[#E5D9F5] px-8 py-6 bg-[#FAF7FE]">
-            <h3 className="font-bold text-[#1a1a2e] text-base mb-3">Información de Contacto</h3>
-            <div className="space-y-1 text-sm">
+          <div className="border-t border-[#E5D9F5] px-4 sm:px-6 md:px-8 py-4 sm:py-6 bg-[#FAF7FE]">
+            <h3 className="font-bold text-[#1a1a2e] text-sm sm:text-base mb-3">Información de Contacto</h3>
+            <div className="space-y-1 text-xs sm:text-sm">
               <p>
                 <span className="font-semibold text-[#4A3570]">Correo electrónico:</span>{' '}
                 <a href="mailto:info@nannyecuador.com" className="text-[#6B4FA0] hover:underline">
